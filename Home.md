@@ -9,6 +9,9 @@ To gather Gachon University students who have spare time to eat lunch/dinner.
 
 # Description of project
 * Login with Gachon University ID & Password
-The user can 
+
+![](http://i66.tinypic.com/dpv1j9.png)
+
+The user can login with Gachon University ID & Password
 * Creating new schedule
 The user can 
