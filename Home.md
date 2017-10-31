@@ -37,4 +37,4 @@ The user can join a room in just 3 steps.
 6. After having meal, server asks for users the survey to evaluate credit point.
 
 ![](http://i68.tinypic.com/i4p98p.png)
-# Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkVGV6TW5KM2NyaWc/view?usp=sharing
+# Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkYmxKcXllX2F5Znc/view?usp=sharing
