@@ -4,7 +4,7 @@
 *  Student ID : 201333852
 *  E-mail : jmandy@naver.com
 
-### role
+### Role : Design structure 
 
 # Ji Ho Kang
 **introduce**
@@ -12,7 +12,7 @@
 *  Student ID : 201433672
 *  E-mail : noel1230@naver.com 
 
-### role
+### Role : Manage Database
 
 # Hong Meoung Pyo
 **introduce**
@@ -20,7 +20,7 @@
 *  Student ID : 201435595
 *  E-mail : lalala8820@naver.com
 
-### role
+### role : GUI(Client)
  
 
 # Jeong Yong hyeok
@@ -29,7 +29,7 @@
 *  Student ID : 201636440
 *  E-mail : dydgur4602@naver.com
 
-### role
+### role : Final presentaton & Survey(server)
  
 ## TimeLine
 ![](http://i63.tinypic.com/34rug7n.png)
