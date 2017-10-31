@@ -32,4 +32,9 @@ The user can join a room in just 3 steps.
 4. Below 0 credit-point users can't use this application.
 5. Also, every user can see all of the users who are participating in chatting room.
 
+![](http://i64.tinypic.com/2127cea.png)
+
+6. After having meal, server asks for users the survey to evaluate credit point.
+
+![](http://i68.tinypic.com/i4p98p.png)
 # Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkVGV6TW5KM2NyaWc/view?usp=sharing
