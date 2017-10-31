@@ -25,4 +25,4 @@ The user can join a room in just 3 steps.
 3. Joining the chatting room, and chat with others.
 
 
-## Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkVGV6TW5KM2NyaWc/view?usp=sharing
+# Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkVGV6TW5KM2NyaWc/view?usp=sharing
