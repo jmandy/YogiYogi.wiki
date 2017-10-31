@@ -25,4 +25,11 @@ The user can join a room in just 3 steps.
 3. Joining the chatting room, and chat with others.
 
 
+* Prevent Strangers / lazy people :
+1. This application can be used only for Gachon University's students.(By using Gachon university's ID)
+2. Each user has credit point.(Initially, point is 50)
+3. If someone is late or no-show, then credit point is be decreased.(Server manages every student's credit point)
+4. Below 0 credit-point users can't use this application.
+5. Also, every user can see all of the users who are participating in chatting room.
+
 # Reference(PPT) : https://drive.google.com/file/d/0BwcEvCsQIYNkVGV6TW5KM2NyaWc/view?usp=sharing
